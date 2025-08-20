@@ -31,7 +31,7 @@ public class Game {
     }
 
     public Game(Long id, String title, Integer year, String genre, String platform,
-                Double score, String imgUlr,
+                Double score, String imgUrl,
                 String shortDescription, String longDescription) {
         this.id = id;
         this.title = title;
@@ -92,12 +92,12 @@ public class Game {
         this.score = score;
     }
 
-    public String getImgUlr() {
+    public String getImgUrl() {
         return imgUrl;
     }
 
-    public void setImgUlr(String imgUlr) {
-        this.imgUrl = imgUlr;
+    public void setImgUrl(String imgUrl) {
+        this.imgUrl = imgUrl;
     }
 
     public String getShortDescription() {
@@ -127,4 +127,5 @@ public class Game {
     public int hashCode() {
         return Objects.hashCode(id);
     }
+
 }
