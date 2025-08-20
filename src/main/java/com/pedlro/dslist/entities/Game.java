@@ -16,10 +16,14 @@ public class Game {
     @Column(name = "game_year")
     private Integer year;
     private String genre;
-    private String platform;
+    private String platforms;
     private Double score;
-    private String imgUlr;
+    private String imgUrl;
+
+    @Column(columnDefinition = "TEXT")
     private String shortDescription;
+
+    @Column(columnDefinition = "TEXT")
     private String longDescription;
 
 
@@ -33,9 +37,9 @@ public class Game {
         this.title = title;
         this.year = year;
         this.genre = genre;
-        this.platform = platform;
+        this.platforms = platform;
         this.score = score;
-        this.imgUlr = imgUlr;
+        this.imgUrl = imgUrl;
         this.shortDescription = shortDescription;
         this.longDescription = longDescription;
     }
@@ -73,11 +77,11 @@ public class Game {
     }
 
     public String getPlatform() {
-        return platform;
+        return platforms;
     }
 
     public void setPlatform(String platform) {
-        this.platform = platform;
+        this.platforms = platform;
     }
 
     public Double getScore() {
@@ -89,11 +93,11 @@ public class Game {
     }
 
     public String getImgUlr() {
-        return imgUlr;
+        return imgUrl;
     }
 
     public void setImgUlr(String imgUlr) {
-        this.imgUlr = imgUlr;
+        this.imgUrl = imgUlr;
     }
 
     public String getShortDescription() {
